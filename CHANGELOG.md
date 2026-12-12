@@ -19,6 +19,14 @@
 * Update README to give an example toward the top of the doc ([ece4afc](https://github.com/main-branch/rspec-path_matchers/commit/ece4afc3edb1e27e96fa3fe70052c99a73f6a221))
 * Update README to give an example toward the top of the doc ([5b0f196](https://github.com/main-branch/rspec-path_matchers/commit/5b0f19646fe6cd7b7cba6c057e690b7b54d5c3c3))
 
+## [0.2.4](https://github.com/main-branch/rspec-path_matchers/compare/v0.2.3...v0.2.4) (2026-12-12)
+
+
+### Other Changes
+
+* Add .gitattributes to check out files with LF line endings ([ff06cf1](https://github.com/main-branch/rspec-path_matchers/commit/ff06cf1fa3066301b3490078cd4bf015eb04a1d9))
+* Require main_branch_shared_rubocop_config 0.1.4 or later ([db98205](https://github.com/main-branch/rspec-path_matchers/commit/db982056943d867ab6e1fd3eac17a74366f704f9))
+
 ## [0.2.3](https://github.com/main-branch/rspec-path_matchers/compare/v0.2.2...v0.2.3) (2026-04-24)
 
 
